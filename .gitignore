@@ -1,0 +1,18 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+
+# Python virtual environment
+.venv/
+
+# Environment files
+.env.local
+
+# Large local model artifact (exceeds GitHub file size limit)
+live-voice-demo-2/model.safetensors
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
